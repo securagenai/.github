@@ -21,7 +21,12 @@ Our automation supports expert decisions; it does not issue certification or leg
 
 We publish research and reproducibility artifacts where they help others check our results.
 
-- **[price-of-peeking](https://github.com/securagenai/price-of-peeking)** — reproducibility artifact for *The Price of Peeking: Anytime-Valid Leakage Detection on ML-KEM EM Traces*: scripts, configurations and aggregate results that regenerate every reported table and figure.
+- **[price-of-peeking](https://github.com/securagenai/price-of-peeking)** — reproducibility artifact for *The Price of Peeking: Anytime-Valid Leakage Detection on ML-KEM EM Traces* ([arXiv:2609.33597](https://arxiv.org/abs/2609.33597)): scripts, configurations and aggregate results that regenerate every reported table and figure.
+- **[edge-rag-trust-mechanisms](https://github.com/securagenai/edge-rag-trust-mechanisms)** — code and per-query data for *Trust Mechanisms for Offline Generative AI at the Edge* ([arXiv:2610.33732](https://arxiv.org/abs/2610.33732)).
+- **[signed-but-steerable](https://github.com/securagenai/signed-but-steerable)** — code, data, reference verifier and pre-registered protocol for *Signed but Steerable: Measuring and Closing the Text-Vector Integrity Gap in Offline Retrieval-Augmented Generation* ([arXiv:2611.06498](https://arxiv.org/abs/2611.06498)).
+- **[edge-embedding-cpu-benchmarks](https://github.com/securagenai/edge-embedding-cpu-benchmarks)** — CPU measurements for *Exact Embedding Verification on an Edge NPU: Measurements and Deployment Constraints* ([arXiv:2611.37400](https://arxiv.org/abs/2611.37400)).
+
+Papers, datasets and the research collection are also on Hugging Face: [huggingface.co/securagenai](https://huggingface.co/securagenai).
 
 ### Company
 
@@ -32,6 +37,7 @@ Company-level certifications and memberships do not imply certification or endor
 ### Contact
 
 - Website: [securagen.ai](https://securagen.ai)
+- Research updates: [securagen.ai on LinkedIn](https://www.linkedin.com/company/securagen-ai)
 - Enquiries: [contact@securagen.ai](mailto:contact@securagen.ai)
 - Security issues: please see our [security policy](https://github.com/securagenai/.github/blob/main/SECURITY.md); do not open public issues for vulnerabilities.
 
