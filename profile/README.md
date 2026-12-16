@@ -25,6 +25,7 @@ We publish research and reproducibility artifacts where they help others check o
 - **[edge-rag-trust-mechanisms](https://github.com/securagenai/edge-rag-trust-mechanisms)** — code and per-query data for *Trust Mechanisms for Offline Generative AI at the Edge* ([arXiv:2610.33732](https://arxiv.org/abs/2610.33732)).
 - **[signed-but-steerable](https://github.com/securagenai/signed-but-steerable)** — code, data, reference verifier and pre-registered protocol for *Signed but Steerable: Measuring and Closing the Text-Vector Integrity Gap in Offline Retrieval-Augmented Generation* ([arXiv:2611.06498](https://arxiv.org/abs/2611.06498)).
 - **[edge-embedding-cpu-benchmarks](https://github.com/securagenai/edge-embedding-cpu-benchmarks)** — CPU measurements for *Exact Embedding Verification on an Edge NPU: Measurements and Deployment Constraints* ([arXiv:2611.37400](https://arxiv.org/abs/2611.37400)).
+- **[pqc-tls-benchmark-dataset](https://github.com/securagenai/pqc-tls-benchmark-dataset)** — ground-truth lab, captured traffic and replay code for *A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange* ([arXiv:2612.05462](https://arxiv.org/abs/2612.05462)); evidence archives on [Zenodo](https://doi.org/10.5281/zenodo.24372079).
 
 Papers, datasets and the research collection are also on Hugging Face: [huggingface.co/securagenai](https://huggingface.co/securagenai).
 
